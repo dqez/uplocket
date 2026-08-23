@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="app/src/main/ic_launcher-playstore.png" width="120" alt="Upload Locket app icon" />
+  <img src="icon.png" width="120" alt="Upload Locket app icon" />
 </p>
 
 <h1 align="center">Upload Locket</h1>
