@@ -10,6 +10,12 @@
 
 Upload Locket lets you post photos and videos to Locket, browse account history, revisit daily memories, and save favorite moments for offline viewing.
 
+## Download
+
+[Download the latest APK](https://github.com/dqez/uplocket/releases/latest/download/app-release.apk)
+
+Requires Android 8.0 or newer (API 26+).
+
 ## Features
 
 ### Upload
@@ -35,9 +41,3 @@ Upload Locket lets you post photos and videos to Locket, browse account history,
 
 - Restore your session, see the active account avatar, and log out with one tap.
 - Move between Home, Grid, Memories, and Heart using the bottom navigation bar.
-
-## Download
-
-Requires Android 13 or newer.
-
-[Download the latest APK](https://github.com/dqez/uplocket/releases/latest/download/app-release.apk)
